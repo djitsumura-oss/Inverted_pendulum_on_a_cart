@@ -1,0 +1,18 @@
+# MATLAB/Simulinkの不要ファイル
+*.asv
+*.autosave
+slprj/
+_history/
+*.slxc
+*.mex*
+*.oct
+*.mj2
+*.tmp
+
+# 生成されたCコードやレポート（必要なければ）
+*_ert_rtw/
+html/
+
+# 今回作った画像など（必要なら管理対象に含めてもOK）
+*.gif
+*.png
